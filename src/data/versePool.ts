@@ -1,0 +1,45 @@
+export type VerseRef = {
+  bookId: string;
+  chapter: number;
+  verse: number;
+};
+
+export const versePool: VerseRef[] = [
+  { bookId: "GEN", chapter: 1, verse: 1 },
+  { bookId: "PSA", chapter: 23, verse: 1 },
+  { bookId: "PSA", chapter: 27, verse: 1 },
+  { bookId: "PSA", chapter: 46, verse: 1 },
+  { bookId: "PSA", chapter: 91, verse: 1 },
+  { bookId: "PSA", chapter: 121, verse: 1 },
+  { bookId: "PSA", chapter: 139, verse: 14 },
+  { bookId: "PRO", chapter: 3, verse: 5 },
+  { bookId: "ISA", chapter: 40, verse: 31 },
+  { bookId: "ISA", chapter: 41, verse: 10 },
+  { bookId: "JER", chapter: 29, verse: 11 },
+  { bookId: "MIC", chapter: 6, verse: 8 },
+  { bookId: "MAT", chapter: 5, verse: 14 },
+  { bookId: "MAT", chapter: 6, verse: 33 },
+  { bookId: "MAT", chapter: 11, verse: 28 },
+  { bookId: "MAT", chapter: 28, verse: 19 },
+  { bookId: "MRK", chapter: 10, verse: 27 },
+  { bookId: "LUK", chapter: 6, verse: 31 },
+  { bookId: "JHN", chapter: 3, verse: 16 },
+  { bookId: "JHN", chapter: 8, verse: 12 },
+  { bookId: "JHN", chapter: 14, verse: 6 },
+  { bookId: "JHN", chapter: 15, verse: 5 },
+  { bookId: "ROM", chapter: 8, verse: 28 },
+  { bookId: "ROM", chapter: 12, verse: 12 },
+  { bookId: "1CO", chapter: 13, verse: 4 },
+  { bookId: "2CO", chapter: 5, verse: 17 },
+  { bookId: "GAL", chapter: 5, verse: 22 },
+  { bookId: "EPH", chapter: 2, verse: 8 },
+  { bookId: "PHP", chapter: 4, verse: 6 },
+  { bookId: "PHP", chapter: 4, verse: 13 },
+  { bookId: "COL", chapter: 3, verse: 23 },
+  { bookId: "1TH", chapter: 5, verse: 16 },
+  { bookId: "HEB", chapter: 11, verse: 1 },
+  { bookId: "JAS", chapter: 1, verse: 5 },
+  { bookId: "1PE", chapter: 5, verse: 7 },
+  { bookId: "1JN", chapter: 4, verse: 8 },
+  { bookId: "REV", chapter: 21, verse: 4 },
+];
