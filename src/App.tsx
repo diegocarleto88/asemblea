@@ -15,6 +15,7 @@ import { BibleBookPage } from "./pages/BibleBookPage";
 import { BibleChapterPage } from "./pages/BibleChapterPage";
 import { BiblePage } from "./pages/BiblePage";
 import { ContactPage } from "./pages/ContactPage";
+import { GalleryPage } from "./pages/GalleryPage";
 import { GenerosityPage } from "./pages/GenerosityPage";
 import { HomePage } from "./pages/HomePage";
 import { LoginPage } from "./pages/LoginPage";
@@ -44,6 +45,7 @@ export function App() {
                   <Route path="palavra" element={<WordPage />} />
                   <Route path="generosidade" element={<GenerosityPage />} />
                   <Route path="testemunhos" element={<TestimoniesPage />} />
+                  <Route path="galeria" element={<GalleryPage />} />
                   <Route path="contato" element={<ContactPage />} />
                   <Route path="entrar" element={<LoginPage />} />
                   <Route path="mais" element={<MorePage />} />

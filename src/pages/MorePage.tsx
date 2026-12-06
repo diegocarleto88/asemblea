@@ -5,6 +5,7 @@ const items = [
   { to: "/palavra", title: "word", hint: "wordHint" },
   { to: "/generosidade", title: "generosity", hint: "generosityHint" },
   { to: "/testemunhos", title: "testimonies", hint: "testimoniesHint" },
+  { to: "/galeria", title: "gallery", hint: "galleryHint" },
   { to: "/contato", title: "contact", hint: "contactHint" },
   { to: "/sobre", title: "about", hint: "aboutHint" },
 ] as const;

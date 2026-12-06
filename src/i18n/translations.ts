@@ -3,6 +3,7 @@ import type { Lang } from "../types";
 export type Messages = {
   language: string;
   back: string;
+  toTop: string;
   login: string;
   logout: string;
   loading: string;
@@ -32,6 +33,7 @@ export type Messages = {
   agendaLead: string;
   upcoming: string;
   past: string;
+  pastPhotos: string;
   noUpcoming: string;
   kinds: Record<"culto" | "ensaio" | "estudo" | "oracao" | "jovens" | "ceia", string>;
   bibleTitle: string;
@@ -67,6 +69,9 @@ export type Messages = {
   map: string;
   openMaps: string;
   callUber: string;
+  galleryTitle: string;
+  galleryLead: string;
+  galleryEmpty: string;
   moreTitle: string;
   moreLead: string;
   loginTitle: string;
@@ -99,6 +104,8 @@ export type Messages = {
     testimoniesHint: string;
     contact: string;
     contactHint: string;
+    gallery: string;
+    galleryHint: string;
     login: string;
     loginHint: string;
     about: string;
@@ -157,6 +164,7 @@ export const messages: Record<Lang, Messages> = {
   pt: {
     language: "Idioma",
     back: "Voltar",
+    toTop: "Voltar ao topo",
     login: "Entrar",
     logout: "Sair",
     loading: "Carregando…",
@@ -192,6 +200,7 @@ export const messages: Record<Lang, Messages> = {
     agendaLead: "Encontros da assembleia.",
     upcoming: "Próximos",
     past: "Anteriores",
+    pastPhotos: "Clique aqui para ver as fotos de eventos passados",
     noUpcoming: "Nenhum encontro marcado.",
     kinds: {
       culto: "Culto",
@@ -234,6 +243,9 @@ export const messages: Record<Lang, Messages> = {
     map: "Mapa",
     openMaps: "Abrir no Maps",
     callUber: "Chamar Uber",
+    galleryTitle: "Galeria",
+    galleryLead: "Fotos dos encontros da assembleia.",
+    galleryEmpty: "Ainda não há fotos neste evento.",
     moreTitle: "Mais",
     moreLead: "O restante da vida da assembleia.",
     loginTitle: "Entrar",
@@ -267,6 +279,8 @@ export const messages: Record<Lang, Messages> = {
       testimoniesHint: "Histórias da assembleia",
       contact: "Contato",
       contactHint: "Dados de contato",
+      gallery: "Galeria",
+      galleryHint: "Fotos dos eventos",
       login: "Entrar",
       loginHint: "Opcional, o app segue aberto",
       about: "Sobre",
@@ -323,6 +337,7 @@ export const messages: Record<Lang, Messages> = {
   es: {
     language: "Idioma",
     back: "Volver",
+    toTop: "Volver arriba",
     login: "Entrar",
     logout: "Salir",
     loading: "Cargando…",
@@ -358,6 +373,7 @@ export const messages: Record<Lang, Messages> = {
     agendaLead: "Encuentros de la asamblea.",
     upcoming: "Próximos",
     past: "Anteriores",
+    pastPhotos: "Haga clic aquí para ver las fotos de los eventos pasados",
     noUpcoming: "No hay encuentros previstos.",
     kinds: {
       culto: "Culto",
@@ -400,6 +416,9 @@ export const messages: Record<Lang, Messages> = {
     map: "Mapa",
     openMaps: "Abrir en Maps",
     callUber: "Pedir Uber",
+    galleryTitle: "Galería",
+    galleryLead: "Fotos de los encuentros de la asamblea.",
+    galleryEmpty: "Todavía no hay fotos de este evento.",
     moreTitle: "Más",
     moreLead: "El resto de la vida de la asamblea.",
     loginTitle: "Entrar",
@@ -433,6 +452,8 @@ export const messages: Record<Lang, Messages> = {
       testimoniesHint: "Historias de la asamblea",
       contact: "Contacto",
       contactHint: "Datos de contacto",
+      gallery: "Galería",
+      galleryHint: "Fotos de los eventos",
       login: "Entrar",
       loginHint: "Opcional, la app sigue abierta",
       about: "Acerca de",
@@ -489,6 +510,7 @@ export const messages: Record<Lang, Messages> = {
   ru: {
     language: "Язык",
     back: "Назад",
+    toTop: "Наверх",
     login: "Войти",
     logout: "Выйти",
     loading: "Загрузка…",
@@ -524,6 +546,7 @@ export const messages: Record<Lang, Messages> = {
     agendaLead: "Встречи собрания.",
     upcoming: "Предстоящие",
     past: "Прошедшие",
+    pastPhotos: "Нажмите здесь, чтобы посмотреть фото прошедших событий",
     noUpcoming: "Встреч не назначено.",
     kinds: {
       culto: "Богослужение",
@@ -566,6 +589,9 @@ export const messages: Record<Lang, Messages> = {
     map: "Карта",
     openMaps: "Открыть в Maps",
     callUber: "Вызвать Uber",
+    galleryTitle: "Галерея",
+    galleryLead: "Фотографии встреч собрания.",
+    galleryEmpty: "В этом событии пока нет фотографий.",
     moreTitle: "Ещё",
     moreLead: "Остальная жизнь собрания.",
     loginTitle: "Войти",
@@ -599,6 +625,8 @@ export const messages: Record<Lang, Messages> = {
       testimoniesHint: "Истории собрания",
       contact: "Контакты",
       contactHint: "Контактные данные",
+      gallery: "Галерея",
+      galleryHint: "Фотографии событий",
       login: "Войти",
       loginHint: "Необязательно, приложение открыто",
       about: "О приложении",
@@ -655,6 +683,7 @@ export const messages: Record<Lang, Messages> = {
   en: {
     language: "Language",
     back: "Back",
+    toTop: "Back to top",
     login: "Sign in",
     logout: "Sign out",
     loading: "Loading…",
@@ -690,6 +719,7 @@ export const messages: Record<Lang, Messages> = {
     agendaLead: "Gatherings of the assembly.",
     upcoming: "Upcoming",
     past: "Past",
+    pastPhotos: "Click here to see photos of past events",
     noUpcoming: "No gatherings scheduled.",
     kinds: {
       culto: "Service",
@@ -732,6 +762,9 @@ export const messages: Record<Lang, Messages> = {
     map: "Map",
     openMaps: "Open in Maps",
     callUber: "Request Uber",
+    galleryTitle: "Gallery",
+    galleryLead: "Photos from the assembly's gatherings.",
+    galleryEmpty: "This event has no photos yet.",
     moreTitle: "More",
     moreLead: "The rest of the life of the assembly.",
     loginTitle: "Sign in",
@@ -765,6 +798,8 @@ export const messages: Record<Lang, Messages> = {
       testimoniesHint: "Stories from the assembly",
       contact: "Contact",
       contactHint: "Contact details",
+      gallery: "Gallery",
+      galleryHint: "Photos from the events",
       login: "Sign in",
       loginHint: "Optional, the app stays open",
       about: "About",

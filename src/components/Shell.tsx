@@ -1,6 +1,6 @@
 import { App as CapacitorApp } from "@capacitor/app";
 import { Capacitor } from "@capacitor/core";
-import { useEffect } from "react";
+import { useEffect, useRef, useState } from "react";
 import { NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import { appConfig } from "../config";
 import { langs } from "../types";
@@ -23,9 +23,17 @@ export function Shell() {
   const tab = tabOf(location.pathname);
   const roots = new Set(["/", "/cancoes", "/biblia", "/agenda", "/generosidade", "/mais"]);
   const canBack = !roots.has(location.pathname);
+  const contentRef = useRef<HTMLElement>(null);
+  const [showTop, setShowTop] = useState(false);
 
   useEffect(() => {
-    document.querySelector(".content")?.scrollTo(0, 0);
+    const content = contentRef.current;
+    if (!content) return;
+    content.scrollTo(0, 0);
+    const onScroll = () => setShowTop(content.scrollTop > 280);
+    onScroll();
+    content.addEventListener("scroll", onScroll, { passive: true });
+    return () => content.removeEventListener("scroll", onScroll);
   }, [location.pathname]);
 
   useEffect(() => {
@@ -69,9 +77,21 @@ export function Shell() {
         </div>
       </header>
 
-      <main className="content">
+      <main className="content" ref={contentRef}>
         <Outlet />
       </main>
+      {showTop && (
+        <button
+          type="button"
+          className="to-top"
+          onClick={() => contentRef.current?.scrollTo({ top: 0, behavior: "smooth" })}
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 14.5 12 8.5l6 6" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+          <span>{t.toTop}</span>
+        </button>
+      )}
 
       <nav className="tabs" aria-label={t.moreTitle}>
         <NavLink to="/" end className={tab === "home" ? "tab active" : "tab"}>
