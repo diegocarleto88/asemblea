@@ -10,6 +10,7 @@ export const appConfig = {
   loginUrl: "",
   offeringUrl: "",
   titherUrl: "",
+  pixKey: "41997551150",
   email: "contato@asemblea.org",
   whatsapp: "",
   instagram: "asambleadediosencarnacion",

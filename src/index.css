@@ -597,6 +597,42 @@ label { display: block; font-size: 0.92rem; }
 
 .btn.whatsapp .icon { width: 22px; height: 22px; }
 
+.pix {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #f8fafc;
+  text-align: left;
+}
+
+.pix-mark {
+  width: 46px;
+  height: 46px;
+  flex: none;
+  object-fit: contain;
+}
+
+.pix-name {
+  display: block;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.pix-key {
+  display: block;
+  margin-top: 2px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
 .instagram-link {
   display: inline-flex;
   align-items: center;

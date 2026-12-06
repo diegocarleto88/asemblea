@@ -52,6 +52,8 @@ export type Messages = {
   generosityLead: string;
   offer: string;
   tither: string;
+  pixCopy: string;
+  pixCopied: string;
   linkMissing: string;
   testimoniesTitle: string;
   testimoniesLead: string;
@@ -226,6 +228,8 @@ export const messages: Record<Lang, Messages> = {
     generosityLead: "Dois caminhos: ofertar ou assumir o compromisso do dízimo.",
     offer: "Ofertar",
     tither: "Quero ser dizimista",
+    pixCopy: "Toque para copiar a chave",
+    pixCopied: "Chave copiada",
     linkMissing: "Este link ainda não foi definido pela assembleia.",
     testimoniesTitle: "Testemunhos",
     testimoniesLead: "Histórias de quem faz parte da assembleia.",
@@ -260,7 +264,7 @@ export const messages: Record<Lang, Messages> = {
     aboutLead: "Um aplicativo da assembleia para o culto, a leitura e o encontro.",
     privacyTitle: "Privacidade",
     privacyBody:
-      "Não há cadastro obrigatório. O nome, se você informar, fica só neste aparelho. A Bíblia e a palavra do dia consultam a internet. Login, oferta e dízimo abrem páginas de fora, definidas pela assembleia.",
+      "Não há cadastro obrigatório. O nome, se você informar, fica só neste aparelho. A Bíblia e a palavra do dia consultam a internet. O login abre uma página de fora, definida pela assembleia. A oferta mostra a chave PIX e o dízimo abre o WhatsApp da sede.",
     creditsTitle: "Textos bíblicos",
     nav: {
       home: "Início",
@@ -399,6 +403,8 @@ export const messages: Record<Lang, Messages> = {
     generosityLead: "Dos caminos: ofrendar o asumir el compromiso del diezmo.",
     offer: "Ofrendar",
     tither: "Quiero diezmar",
+    pixCopy: "Toque para copiar la clave",
+    pixCopied: "Clave copiada",
     linkMissing: "Este enlace todavía no fue definido por la asamblea.",
     testimoniesTitle: "Testimonios",
     testimoniesLead: "Historias de quienes forman parte de la asamblea.",
@@ -433,7 +439,7 @@ export const messages: Record<Lang, Messages> = {
     aboutLead: "Una aplicación de la asamblea para el culto, la lectura y el encuentro.",
     privacyTitle: "Privacidad",
     privacyBody:
-      "No hay registro obligatorio. El nombre, si lo informas, queda solo en este aparato. La Biblia y la palabra del día consultan internet. El inicio de sesión, la ofrenda y el diezmo abren páginas externas, definidas por la asamblea.",
+      "No hay registro obligatorio. El nombre, si lo informas, queda solo en este aparato. La Biblia y la palabra del día consultan internet. El inicio de sesión abre una página externa, definida por la asamblea. La ofrenda muestra la clave PIX y el diezmo abre el WhatsApp de la sede.",
     creditsTitle: "Textos bíblicos",
     nav: {
       home: "Inicio",
@@ -572,6 +578,8 @@ export const messages: Record<Lang, Messages> = {
     generosityLead: "Два пути: пожертвование или обязательство десятины.",
     offer: "Пожертвовать",
     tither: "Хочу давать десятину",
+    pixCopy: "Нажмите, чтобы скопировать ключ",
+    pixCopied: "Ключ скопирован",
     linkMissing: "Собрание ещё не указало эту ссылку.",
     testimoniesTitle: "Свидетельства",
     testimoniesLead: "Истории тех, кто принадлежит к собранию.",
@@ -606,7 +614,7 @@ export const messages: Record<Lang, Messages> = {
     aboutLead: "Приложение собрания для богослужения, чтения и встреч.",
     privacyTitle: "Конфиденциальность",
     privacyBody:
-      "Регистрация не обязательна. Имя, если вы его укажете, остаётся только на этом устройстве. Библия и слово дня обращаются к интернету. Вход, пожертвование и десятина открывают внешние страницы, которые задаёт собрание.",
+      "Регистрация не обязательна. Имя, если вы его укажете, остаётся только на этом устройстве. Библия и слово дня обращаются к интернету. Вход открывает внешнюю страницу, которую задаёт собрание. Пожертвование показывает ключ PIX, а десятина открывает WhatsApp центра.",
     creditsTitle: "Библейские тексты",
     nav: {
       home: "Начало",
@@ -745,6 +753,8 @@ export const messages: Record<Lang, Messages> = {
     generosityLead: "Two paths: give an offering or take on the commitment of the tithe.",
     offer: "Give an offering",
     tither: "I want to tithe",
+    pixCopy: "Tap to copy the key",
+    pixCopied: "Key copied",
     linkMissing: "The assembly has not set this link yet.",
     testimoniesTitle: "Testimonies",
     testimoniesLead: "Stories from people in the assembly.",
@@ -779,7 +789,7 @@ export const messages: Record<Lang, Messages> = {
     aboutLead: "An app of the assembly for worship, reading, and gathering.",
     privacyTitle: "Privacy",
     privacyBody:
-      "No account is required. A name, if you give one, stays only on this device. The Bible and the word of the day use the internet. Sign-in, offering, and tithe open outside pages chosen by the assembly.",
+      "No account is required. A name, if you give one, stays only on this device. The Bible and the word of the day use the internet. Sign-in opens an outside page chosen by the assembly. The offering shows the PIX key, and the tithe opens the headquarters WhatsApp.",
     creditsTitle: "Bible texts",
     nav: {
       home: "Home",
